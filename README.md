@@ -1,10 +1,10 @@
 # liNterNoka_11
 
-个人归档站：把散在各处的产物收进一个地方，一条记录一件事——改过的条目、写过的说明、做过的项目。
+个人归档站。一条记录一件事，收的多半是改过的条目、写过的说明、做过的项目。
 
-线上 <https://linternoka.github.io/>，绑了自定义域名 <https://www.whitealice.cn/>。
+线上 <https://linternoka.github.io/>，另外绑了 <https://www.whitealice.cn/>。
 
-Hugo + PaperMod 生成静态页，推到 `main` 由 GitHub Actions 构建后发布到 GitHub Pages。没有后端，没有数据库，加内容就是加一个 md。
+页面用 Hugo 和 PaperMod 生成，推到 `main` 后由 GitHub Actions 构建，发到 GitHub Pages。站点没有后端和数据库，加一条记录就是往 `content/archive/` 放一个 md 文件。
 
 ## 站里有什么
 
