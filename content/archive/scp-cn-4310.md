@@ -1,8 +1,8 @@
 ---
 title: "SCP-CN-4310（已删除）"
 date: 2026-02-21T00:00:00+08:00
-platform: ["scp"]
-kind: ["deleted"]
+platforms: ["scp"]
+kinds: ["deleted"]
 hideSummary: true
 categories: ["scp"]
 source: "https://scpper.mer.run/page/1468155578"

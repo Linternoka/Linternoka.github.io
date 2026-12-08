@@ -1,8 +1,8 @@
 ---
 title: "SCP-CN-4234"
 date: 2026-04-16T00:00:00+08:00
-platform: ["scp"]
-kind: ["article"]
+platforms: ["scp"]
+kinds: ["article"]
 hideSummary: true
 categories: ["scp"]
 source: "https://scp-wiki-cn.wikidot.com/scp-cn-4234"

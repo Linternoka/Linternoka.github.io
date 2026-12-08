@@ -4,8 +4,8 @@ date: 2025-12-06T00:00:00+08:00
 description: "在推特上，有人分享了自己与《妖精的物理学―PHysics PHenomenon PHantom―》的作者电磁幽体的聊天记录。"
 categories: ["杂谈"]
 tags: ["轻小说", "翻译"]
-platform: ["bilibili"]
-kind: ["article"]
+platforms: ["bilibili"]
+kinds: ["article"]
 hideSummary: true
 slug: "fairy-physics-author-talk"
 cover:

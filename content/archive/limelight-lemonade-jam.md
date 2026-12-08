@@ -4,8 +4,8 @@ date: 2025-09-20T00:00:00+08:00
 description: "柚子的新作《LimeLight Lemonade Jam》也快要发售了。整理了共通线的剧情，说不定会对一些人有帮助。"
 categories: ["杂谈"]
 tags: ["galgame", "剧透"]
-platform: ["bilibili"]
-kind: ["article"]
+platforms: ["bilibili"]
+kinds: ["article"]
 hideSummary: true
 slug: "limelight-lemonade-jam"
 cover:

@@ -1,8 +1,8 @@
 ---
 title: "Linternoka的作者页（原来如此，是作者页）"
 date: 2026-07-22T00:00:00+08:00
-platform: ["scp"]
-kind: ["profile"]
+platforms: ["scp"]
+kinds: ["profile"]
 hideSummary: true
 categories: ["scp"]
 source: "https://scp-wiki-cn.wikidot.com/linternoka"

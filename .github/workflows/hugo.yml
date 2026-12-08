@@ -18,10 +18,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # 禁网审计无法核实提交 SHA，四个 action（checkout@v4、actions-hugo@v3、upload-pages-artifact@v3、deploy-pages@v4）暂留可变主版本 tag；联网后应逐个钉 SHA
       - uses: actions/checkout@v4
         with:
           submodules: recursive
-          fetch-depth: 0
+          fetch-depth: 1 # 未启用 enableGitInfo，lastmod 来自 front matter，构建不需要完整历史
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3

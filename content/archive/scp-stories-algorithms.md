@@ -1,8 +1,8 @@
 ---
 title: "故事、算法、意义量产"
 date: 2026-05-25T00:00:00+08:00
-platform: ["scp"]
-kind: ["article"]
+platforms: ["scp"]
+kinds: ["article"]
 hideSummary: true
 categories: ["scp"]
 source: "https://scp-wiki-cn.wikidot.com/stories-algorithms-meaning-making-at-scale"

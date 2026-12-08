@@ -15,6 +15,7 @@ summaryLength = 60
   category = 'categories'
   platform = 'platforms'
   kind = 'kinds'
+  tag = 'tags'
 
 [outputs]
   home = ['HTML', 'RSS', 'JSON']
@@ -25,7 +26,9 @@ summaryLength = 60
 
 [params]
   env = 'production'
-  description = ''
+  description = 'liNterNoka_11 的个人归档站：萌娘百科编辑记录、SCP 基金会中文分部作品与 ACGN 杂谈。'
+  author = 'liNterNoka_11'
+  images = ['images/og.png']
   defaultTheme = 'auto'
   ShowReadingTime = false
   ShowShareButtons = false
@@ -77,7 +80,7 @@ summaryLength = 60
 
   [[params.socialIcons]]
     name = 'rss'
-    url = 'https://linternoka.github.io/index.xml'
+    url = 'https://www.whitealice.cn/index.xml'
 
   [[params.socialIcons]]
     name = 'email'
@@ -109,16 +112,12 @@ summaryLength = 60
     weight = 30
 
   [[menu.main]]
-    identifier = 'scp'
+    identifier = 'scp-category'
     name = 'SCP'
     url = '/categories/scp/'
     weight = 40
 
-  [[menu.main]]
-    identifier = 'works'
-    name = '推荐'
-    url = '/works/'
-    weight = 50
+  # 推荐（/works/）暂下主菜单：空页，等有内容再加回（原 identifier 'works'，weight 50）
 
   [[menu.main]]
     identifier = 'search'
