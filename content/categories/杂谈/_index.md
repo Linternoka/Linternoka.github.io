@@ -9,4 +9,8 @@ description: "有关 ACGN 的杂谈、翻译与记录。"
 
 {{< entry "fairy-physics-author-talk" >}}
 
+{{< entry "fairy-physics-review" >}}
+
+{{< entry "death-game-review" >}}
+
 {{< entry "limelight-lemonade-jam" >}}

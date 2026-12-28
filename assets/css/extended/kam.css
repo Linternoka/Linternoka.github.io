@@ -40,7 +40,18 @@
   --nav-width: 920px;
   --main-width: 700px;
   --radius: 4px;
-  --scrollthumb: #a3a398;
+  /* 浅色：R=G=B 的纯中性灰，不带色相 */
+  --theme: #eaeaea;
+  --entry: #f5f5f5;
+  --primary: #1b1b1b;
+  --secondary: #5c5c5c;
+  --tertiary: #d6d6d6;
+  --content: #2c2c2c;
+  --code-bg: #e2e2e2;
+  --code-block-bg: #1e1e1e;
+  --border: #d4d4d4;
+  --scrollthumb: #ababab;
+  --dot-color: rgba(0, 0, 0, 0.08);
 }
 
 /* 深色：主题默认带蓝灰调，换成中性灰 */
@@ -55,6 +66,7 @@
   --code-block-bg: #1f1f1f;
   --border: #2a2a2a;
   --scrollthumb: #585e64;
+  --dot-color: rgba(255, 255, 255, 0.04);
 }
 
 body {
@@ -62,6 +74,20 @@ body {
     "思源宋体", "Songti SC", STSong, SimSun, serif;
   line-height: 1.95;
   letter-spacing: 0.01em;
+  background-color: var(--theme);
+  background-image: radial-gradient(circle, var(--dot-color) 1px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+
+html {
+  background-color: var(--theme);
+}
+
+/* 列表页原本换成 code-bg，统一回页面底色，点阵才连续 */
+body.list {
+  background-color: var(--theme);
+  background-image: radial-gradient(circle, var(--dot-color) 1px, transparent 1.2px);
+  background-size: 24px 24px;
 }
 
 /* 标题与界面元素用黑体，跟正文的宋体拉开层次 */
@@ -635,6 +661,74 @@ html {
   color: var(--secondary);
   font-size: 0.92rem;
   letter-spacing: 0.05em;
+}
+
+.home-hero__socials {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 0.6rem;
+  margin-top: 12px;
+  line-height: 1;
+}
+
+.home-hero__socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  color: var(--secondary);
+  transition: color 0.2s ease;
+}
+
+.home-hero__socials a:hover,
+.home-hero__socials a:focus-visible {
+  color: var(--primary);
+}
+
+.home-hero__socials a:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 2px;
+}
+
+.home-hero__socials svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+.social-icon {
+  display: block;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  background-color: currentColor;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.social-icon--moegirl {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  -webkit-mask-image: none;
+  mask-image: none;
+  font-family: "Kam Sans", "Noto Sans SC", "Source Han Sans SC", "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.social-icon--bangumi {
+  -webkit-mask-image: url("/icons/bangumi.svg");
+  mask-image: url("/icons/bangumi.svg");
 }
 
 /* 导言：所有段落与正文同字号、同字重、同颜色 */

@@ -86,6 +86,26 @@ summaryLength = 60
     name = 'email'
     url = 'mailto:linternoka@outlook.com'
 
+  [[params.homeSocials]]
+    name = 'GitHub'
+    icon = 'github'
+    url = 'https://github.com/Linternoka'
+
+  [[params.homeSocials]]
+    name = 'Bilibili'
+    icon = 'bilibili'
+    url = 'https://space.bilibili.com/1798764901'
+
+  [[params.homeSocials]]
+    name = '萌娘百科'
+    icon = 'moegirl'
+    url = 'https://zh.moegirl.org.cn/User:%E7%A3%B7%E7%83%81'
+
+  [[params.homeSocials]]
+    name = 'Bangumi'
+    icon = 'bangumi'
+    url = 'https://bgm.tv/user/linternoka11'
+
 [menu]
   [[menu.main]]
     identifier = 'home'

@@ -8,6 +8,15 @@
   {{- with $pm.subtitle }}
   <p class="home-hero__subtitle">{{ . }}</p>
   {{- end }}
+  {{- with site.Params.homeSocials }}
+  <nav class="home-hero__socials" aria-label="社交链接">
+    {{- range . }}
+    <a href="{{ .url }}" target="_blank" rel="noopener noreferrer me" aria-label="{{ .name }}" title="{{ .name }}">
+      {{- partial "social-icon.html" (dict "name" .icon) -}}
+    </a>
+    {{- end }}
+  </nav>
+  {{- end }}
 </div>
 {{- with .Content }}
 <div class="post-content md-content home-intro">
