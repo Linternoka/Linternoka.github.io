@@ -41,6 +41,10 @@
   --main-width: 700px;
   --radius: 4px;
   --scrollthumb: #a3a398;
+  /* 浅色：页面纯白，卡片用浅灰与底色区分 */
+  --theme: #ffffff;
+  --entry: #f5f5f5;
+  --border: #dedede;
 }
 
 /* 深色：主题默认带蓝灰调，换成中性灰 */
@@ -589,7 +593,7 @@ html {
   }
 }
 
-/* 文章页放宽到 960：中文长文一行五十来字更舒服；目录改走右下角抽屉，不再占栏宽 */
+/* 文章页放宽到 960：中文长文一行五十来字更舒服 */
 @media (min-width: 1200px) {
   body:not(.list) .main {
     max-width: calc(960px + var(--gap) * 2);
