@@ -41,8 +41,6 @@
   --main-width: 700px;
   --radius: 4px;
   --scrollthumb: #a3a398;
-  /* 浅色保持主题默认白底；点阵只留给深色 */
-  --dot-color: transparent;
 }
 
 /* 深色：主题默认带蓝灰调，换成中性灰 */
@@ -57,7 +55,6 @@
   --code-block-bg: #1f1f1f;
   --border: #2a2a2a;
   --scrollthumb: #585e64;
-  --dot-color: rgba(255, 255, 255, 0.04);
 }
 
 body {
@@ -75,12 +72,6 @@ html {
 /* 列表页统一回页面底色 */
 body.list {
   background-color: var(--theme);
-}
-
-:root[data-theme="dark"] body,
-:root[data-theme="dark"] body.list {
-  background-image: radial-gradient(circle, var(--dot-color) 1px, transparent 1.2px);
-  background-size: 24px 24px;
 }
 
 /* 标题与界面元素用黑体，跟正文的宋体拉开层次 */
