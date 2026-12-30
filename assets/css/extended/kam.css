@@ -40,18 +40,9 @@
   --nav-width: 920px;
   --main-width: 700px;
   --radius: 4px;
-  /* 浅色：R=G=B 的纯中性灰，不带色相 */
-  --theme: #eaeaea;
-  --entry: #f5f5f5;
-  --primary: #1b1b1b;
-  --secondary: #5c5c5c;
-  --tertiary: #d6d6d6;
-  --content: #2c2c2c;
-  --code-bg: #e2e2e2;
-  --code-block-bg: #1e1e1e;
-  --border: #d4d4d4;
-  --scrollthumb: #ababab;
-  --dot-color: rgba(0, 0, 0, 0.08);
+  --scrollthumb: #a3a398;
+  /* 浅色保持主题默认白底；点阵只留给深色 */
+  --dot-color: transparent;
 }
 
 /* 深色：主题默认带蓝灰调，换成中性灰 */
@@ -75,17 +66,19 @@ body {
   line-height: 1.95;
   letter-spacing: 0.01em;
   background-color: var(--theme);
-  background-image: radial-gradient(circle, var(--dot-color) 1px, transparent 1.2px);
-  background-size: 24px 24px;
 }
 
 html {
   background-color: var(--theme);
 }
 
-/* 列表页原本换成 code-bg，统一回页面底色，点阵才连续 */
+/* 列表页统一回页面底色 */
 body.list {
   background-color: var(--theme);
+}
+
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] body.list {
   background-image: radial-gradient(circle, var(--dot-color) 1px, transparent 1.2px);
   background-size: 24px 24px;
 }
